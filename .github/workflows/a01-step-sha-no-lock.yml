@@ -22,6 +22,6 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Check out the public fixture repository
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        uses: actions/checkout@v6.0.2
         with:
           persist-credentials: false
