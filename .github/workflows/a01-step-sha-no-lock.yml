@@ -21,4 +21,4 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Run the pinned composite fixture
-        uses: test-sshedge-org/gha-fixture-action-nested-sha@6196b7b4ed0d86b5765d0e73c9e56e7b035c3391
+        uses: test-sshedge-org/gha-fixture-action-nested-sha@7a4ec57873c6d183f28b443a05a0aeb03d70666d
