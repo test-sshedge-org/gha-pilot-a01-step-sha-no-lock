@@ -25,4 +25,4 @@ jobs:
 
   call:
     needs: test
-    uses: test-sshedge-org/test-sha-reusable-source/.github/workflows/reusable.yml@da2d630c314cc8b3a7c07158c0bece83b0cd7660
+    uses: test-sshedge-org/test-sha-reusable-source/.github/workflows/reusable.yml@b7ba1d3b00ca080212eeed353d69d185932e2b5d
