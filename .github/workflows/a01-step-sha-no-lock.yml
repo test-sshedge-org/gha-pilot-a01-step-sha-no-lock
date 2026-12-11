@@ -9,7 +9,7 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-name: A01 - Exact step SHA without a lockfile
+name: R02 - Caller and callee lockfile scope
 
 on: workflow_dispatch
 
@@ -22,3 +22,7 @@ jobs:
     steps:
       - name: Run the inert external fixture
         uses: sshedge71/test-allowlist-action-src2-1796737202@v2
+
+  call:
+    needs: test
+    uses: test-sshedge-org/test-sha-reusable-source/.github/workflows/reusable.yml@da2d630c314cc8b3a7c07158c0bece83b0cd7660
