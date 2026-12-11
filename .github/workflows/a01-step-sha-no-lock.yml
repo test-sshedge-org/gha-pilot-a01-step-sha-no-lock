@@ -9,7 +9,7 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-name: A01 - Exact step SHA without a lockfile
+name: T01 - Nested action SHA allowlist
 
 on: workflow_dispatch
 
@@ -20,5 +20,5 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Run the inert external fixture
-        uses: sshedge71/test-allowlist-action-src2-1796737202@a846bbe671bfc153134ccf69bebfc4d695383f41
+      - name: Run the pinned composite fixture
+        uses: test-sshedge-org/gha-fixture-action-nested-sha@6196b7b4ed0d86b5765d0e73c9e56e7b035c3391
