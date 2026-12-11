@@ -21,4 +21,4 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Run the inert external fixture
-        uses: sshedge71/test-allowlist-action-src2-1796737202@a846bbe671bfc153134ccf69bebfc4d695383f41
+        uses: sshedge71/test-allowlist-action-src2-1796737202@v2
