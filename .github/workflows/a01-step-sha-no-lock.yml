@@ -17,4 +17,4 @@ permissions: {}
 
 jobs:
   call:
-    uses: test-sshedge-org/test-sha-reusable-source/.github/workflows/reusable.yml@8085a0d77b37d0fee7200b5dc1381d1de2d58fc4
+    uses: test-sshedge-org/test-sha-reusable-source/.github/workflows/reusable.yml@r01-reusable-pin-control
