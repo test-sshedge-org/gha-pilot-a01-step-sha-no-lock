@@ -9,16 +9,12 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-name: A01 - Exact step SHA without a lockfile
+name: R01 - Reusable workflow SHA versus tag
 
 on: workflow_dispatch
 
 permissions: {}
 
 jobs:
-  test:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Run the inert external fixture
-        uses: sshedge71/test-allowlist-action-src2-1796737202@a846bbe671bfc153134ccf69bebfc4d695383f41
+  call:
+    uses: test-sshedge-org/test-sha-reusable-source/.github/workflows/reusable.yml@8085a0d77b37d0fee7200b5dc1381d1de2d58fc4
