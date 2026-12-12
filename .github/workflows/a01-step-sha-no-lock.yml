@@ -9,16 +9,12 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-name: A01 - Exact step SHA without a lockfile
+name: R03 - Nested reusable workflow refs
 
 on: workflow_dispatch
 
 permissions: {}
 
 jobs:
-  test:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Run the inert external fixture
-        uses: sshedge71/test-allowlist-action-src2-1796737202@a846bbe671bfc153134ccf69bebfc4d695383f41
+  call-middle:
+    uses: test-sshedge-org/gha-fixture-action-nested-sha/.github/workflows/r03-middle.yml@0424b6d6393da328f117c64380b715974d5f5846
