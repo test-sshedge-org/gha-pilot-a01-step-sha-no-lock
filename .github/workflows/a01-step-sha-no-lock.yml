@@ -17,4 +17,4 @@ permissions: {}
 
 jobs:
   call-leaf:
-    uses: sshedge71/test-allowlist-action-src2-1796737202/.github/workflows/r07-leaf.yml@733defe0820e5676392e0f9055dc1e0759f0876e
+    uses: sshedge71/test-allowlist-action-src2-1796737202/.github/workflows/r07-leaf.yml@3ae25aa95e63ef0193fdbe5a2ecb67bc845126ec
