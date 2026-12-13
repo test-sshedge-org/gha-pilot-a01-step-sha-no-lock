@@ -4,10 +4,10 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/a01-step-sha-no-lock.yml':
-        - 'sshedge71/test-allowlist-action-src2-1796737202@v2'
+        - 'sshedge71/test-allowlist-action-src2-1796737202@l07-lock-allowlist-control'
 dependencies:
-    'sshedge71/test-allowlist-action-src2-1796737202@v2':
-        ref: 'v2'
-        commit: 'sha1-a846bbe671bfc153134ccf69bebfc4d695383f41'
+    'sshedge71/test-allowlist-action-src2-1796737202@l07-lock-allowlist-control':
+        ref: 'l07-lock-allowlist-control'
+        commit: 'sha1-53f5af6f6e08df1a220ce01c2c54685b3c083b75'
         owner_id: 206508314
         repo_id: 1488524043
