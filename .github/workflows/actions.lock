@@ -5,6 +5,8 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/a01-step-sha-no-lock.yml':
         - 'sshedge71/test-allowlist-action-src2-1796737202@v2'
+    '.github/workflows/l04-sibling.yml':
+        - 'sshedge71/test-allowlist-action-src2-1796737202@v2'
 dependencies:
     'sshedge71/test-allowlist-action-src2-1796737202@v2':
         ref: 'v2'
