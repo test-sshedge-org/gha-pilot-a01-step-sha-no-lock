@@ -9,9 +9,12 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-name: A01 - Exact step SHA without a lockfile
+name: L04 - Workflow-scoped action lock
 
-on: workflow_dispatch
+on:
+  push:
+    branches: [l04-workflow-coverage]
+    paths: [.github/workflows/actions.lock]
 
 permissions: {}
 
@@ -21,4 +24,4 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Run the inert external fixture
-        uses: sshedge71/test-allowlist-action-src2-1796737202@a846bbe671bfc153134ccf69bebfc4d695383f41
+        uses: sshedge71/test-allowlist-action-src2-1796737202@v2
