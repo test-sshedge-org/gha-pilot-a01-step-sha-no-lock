@@ -9,16 +9,32 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-name: A01 - Exact step SHA without a lockfile
+name: L09 - Local composite coverage
+run-name: "L09 (${{ github.ref_name }}; run_local=${{ inputs.run_local }})"
 
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      run_local:
+        description: Run the local composite
+        type: boolean
+        required: true
+        default: false
 
-permissions: {}
+permissions:
+  contents: read
 
 jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Run the inert external fixture
-        uses: sshedge71/test-allowlist-action-src2-1796737202@v2
+      - name: Check out the workflow commit
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Call the local composite
+        if: ${{ inputs.run_local }}
+        uses: ./.github/actions/l09-local
+      - name: Finish the job
+        run: echo "L09 reached the final step"
