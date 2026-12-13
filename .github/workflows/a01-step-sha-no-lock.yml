@@ -9,16 +9,17 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-name: A01 - Exact step SHA without a lockfile
-
-on: workflow_dispatch
-
+name: Conditional pilot - Nested reusable workflows
+on:
+  workflow_dispatch:
+    inputs:
+      run_guarded:
+        description: Run the guarded step or job
+        type: boolean
+        required: true
 permissions: {}
-
 jobs:
-  test:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Run the inert external fixture
-        uses: sshedge71/test-allowlist-action-src2-1796737202@a846bbe671bfc153134ccf69bebfc4d695383f41
+  call-middle:
+    uses: test-sshedge-org/gha-fixture-action-nested-sha/.github/workflows/cond-middle.yml@eb07894c91dca2f774d73a85d6d5c346ee4959e8
+    with:
+      run_guarded: ${{ inputs.run_guarded }}
