@@ -35,6 +35,6 @@ jobs:
           persist-credentials: false
       - name: Call the local composite
         if: ${{ inputs.run_local }}
-        uses: ./.github/actions/l09-local
+        uses: $/.github/actions/l09-local
       - name: Finish the job
         run: echo "L09 reached the final step"
