@@ -4,10 +4,10 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/a01-step-sha-no-lock.yml':
-        - 'sshedge71/test-allowlist-action-src2-1796737202@v2'
+        - 'sshedge71/test-allowlist-action-src2-1796737202@l06-movable-fixture'
 dependencies:
-    'sshedge71/test-allowlist-action-src2-1796737202@v2':
-        ref: 'v2'
+    'sshedge71/test-allowlist-action-src2-1796737202@l06-movable-fixture':
+        ref: 'l06-movable-fixture'
         commit: 'sha1-a846bbe671bfc153134ccf69bebfc4d695383f41'
         owner_id: 206508314
         repo_id: 1488524043
